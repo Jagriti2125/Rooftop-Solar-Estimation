@@ -43,3 +43,36 @@ python3 generate_side_by_side.py
 
 ## Tech Stack
 Python, PyTorch, NumPy, OpenCV, Matplotlib
+
+---
+
+## Project Architecture
+
+The system follows a complete pipeline:
+
+1. Satellite image input
+2. Semantic segmentation
+3. Rooftop area calculation
+4. Obstruction removal
+5. Solar capacity estimation
+6. CSV inventory generation
+7. Statistical analysis and visualization
+
+---
+
+## Future Scope
+
+- Integration with GIS systems
+- Shadow and orientation analysis
+- Real-world scaling calibration
+- Web deployment for public usage
+- Support for city-scale solar planning
+
+---
+
+## Applications
+
+- Urban solar planning
+- Smart city development
+- Renewable energy analysis
+- Large-scale rooftop assessment
