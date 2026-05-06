@@ -30,7 +30,7 @@ Input Image → Segmentation → Area Calculation → Usable Area → Solar Esti
 
 ## Sample Output
 
-![Output](images/sample_output/1.png)
+![Output](best_outputs/420.png)
 
 ---
 
